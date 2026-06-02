@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FinanceFlow maskable icon">
+  <rect width="512" height="512" fill="#a855f7"/>
+  <circle cx="256" cy="256" r="205" fill="#ffffff" opacity=".16"/>
+  <path d="M132 315c38-108 91 109 181-83 19-40 42-60 70-60" fill="none" stroke="#fff" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="384" cy="172" r="34" fill="#fff"/>
+</svg>

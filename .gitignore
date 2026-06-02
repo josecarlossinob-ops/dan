@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+server/financeflow-data.json
+*.log
+public/**/*.png
+public/**/*.ico

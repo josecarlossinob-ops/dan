@@ -1,0 +1,32 @@
+{
+  "name": "financeflow-lovable",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "server": "node server/index.js",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "vite": "latest",
+    "typescript": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "recharts": "latest",
+    "face-api.js": "latest",
+    "express": "latest",
+    "cors": "latest",
+    "jsonwebtoken": "latest",
+    "node-cron": "latest",
+    "web-push": "latest",
+    "idb": "latest"
+  },
+  "devDependencies": {
+    "eslint": "latest",
+    "tailwindcss": "latest",
+    "postcss": "latest",
+    "autoprefixer": "latest"
+  }
+}
